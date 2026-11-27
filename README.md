@@ -37,7 +37,7 @@ brew install numworks/tap/arm-none-eabi-gcc node # Or equivalent on your OS
 make
 ```
 
-You should now have a `target/voord.nwa` file that you can distribute! Anyone can now install it on their calculator from the [NumWorks online uploader](https://my.numworks.com/apps).
+You should now have a `target/camille.nwa` file that you can distribute! Anyone can now install it on their calculator from the [NumWorks online uploader](https://my.numworks.com/apps).
 
 ## Run the app locally
 
